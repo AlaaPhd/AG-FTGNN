@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{AG-FTGNN validation sensitivity on European Credit Card, seed 42. Bold marks the best metric or lowest training time within each condition.}
+\label{tab:european-k-sensitivity}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Condition} & \textbf{k} & \textbf{F1-score} & \textbf{ROC--AUC} & \textbf{AP} & \textbf{Training time (s)} \\
+\midrule
+Original & 3 & 0.8707 & 0.9506 & 0.8673 & \textbf{64.47} \\
+Original & 5 & 0.8671 & 0.9785 & 0.8712 & 66.69 \\
+Original & 10 & \textbf{0.8889} & 0.9671 & \textbf{0.8808} & 70.55 \\
+Original & 15 & 0.8844 & \textbf{0.9825} & 0.8776 & 74.89 \\
+SMOTE & 3 & \textbf{0.8725} & 0.9619 & \textbf{0.8547} & 114.98 \\
+SMOTE & 5 & \textbf{0.8725} & \textbf{0.9681} & 0.8443 & 118.37 \\
+SMOTE & 10 & 0.8571 & 0.9633 & 0.8424 & \textbf{90.41} \\
+SMOTE & 15 & 0.8652 & 0.9445 & 0.8495 & 144.85 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

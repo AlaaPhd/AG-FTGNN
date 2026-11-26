@@ -1,0 +1,56 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{European Credit Card validation sensitivity at seed 42. Bold marks the selected k. Fit times apply to the listed device.}
+\label{tab:european-k-sensitivity-all-models}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllccccc}
+\toprule
+\textbf{Model} & \textbf{Condition} & \textbf{Representation} & \textbf{Device} & \textbf{k} & \textbf{F1-score} & \textbf{ROC--AUC} & \textbf{AP} & \textbf{Fit time (s)} \\
+\midrule
+GraphSAGE & Original & Full-30 & cpu & 3 & 0.8767 & 0.9808 & 0.8572 & 47.47 \\
+GraphSAGE & Original & Full-30 & cpu & 5 & 0.8591 & 0.9733 & 0.8432 & 41.59 \\
+GraphSAGE & Original & Full-30 & cpu & 10 & 0.8627 & 0.9751 & 0.8560 & 68.48 \\
+GraphSAGE & Original & Full-30 & cpu & \textbf{15} & 0.8794 & 0.9735 & 0.8643 & 75.50 \\
+AG-FTGNN & Original & Full-30 & cuda & 3 & 0.8707 & 0.9506 & 0.8673 & 64.47 \\
+AG-FTGNN & Original & Full-30 & cuda & 5 & 0.8671 & 0.9785 & 0.8712 & 66.69 \\
+AG-FTGNN & Original & Full-30 & cuda & \textbf{10} & 0.8889 & 0.9671 & 0.8808 & 70.55 \\
+AG-FTGNN & Original & Full-30 & cuda & 15 & 0.8844 & 0.9825 & 0.8776 & 74.89 \\
+GraphSAGE & Original & PCA-27 & cpu & 3 & 0.8667 & 0.9749 & 0.8563 & 47.56 \\
+GraphSAGE & Original & PCA-27 & cpu & 5 & 0.8667 & 0.9766 & 0.8589 & 52.50 \\
+GraphSAGE & Original & PCA-27 & cpu & \textbf{10} & 0.8649 & 0.9726 & 0.8647 & 85.46 \\
+GraphSAGE & Original & PCA-27 & cpu & 15 & 0.8844 & 0.9811 & 0.8619 & 108.42 \\
+AG-FTGNN & Original & PCA-27 & cuda & 3 & 0.8684 & 0.9680 & 0.8639 & 64.74 \\
+AG-FTGNN & Original & PCA-27 & cuda & \textbf{5} & 0.8784 & 0.9768 & 0.8732 & 65.65 \\
+AG-FTGNN & Original & PCA-27 & cuda & 10 & 0.8742 & 0.9765 & 0.8679 & 71.09 \\
+AG-FTGNN & Original & PCA-27 & cuda & 15 & 0.8844 & 0.9709 & 0.8688 & 75.54 \\
+GraphSAGE & Original & PCA-19 & cpu & 3 & 0.8138 & 0.9485 & 0.8110 & 30.39 \\
+GraphSAGE & Original & PCA-19 & cpu & 5 & 0.8219 & 0.9621 & 0.8142 & 43.15 \\
+GraphSAGE & Original & PCA-19 & cpu & \textbf{10} & 0.8289 & 0.9736 & 0.8293 & 86.32 \\
+GraphSAGE & Original & PCA-19 & cpu & 15 & 0.8312 & 0.9696 & 0.8154 & 92.23 \\
+AG-FTGNN & Original & PCA-19 & cuda & 3 & 0.8511 & 0.9579 & 0.8267 & 63.23 \\
+AG-FTGNN & Original & PCA-19 & cuda & 5 & 0.8400 & 0.9576 & 0.7857 & 21.61 \\
+AG-FTGNN & Original & PCA-19 & cuda & 10 & 0.8456 & 0.9641 & 0.8310 & 52.27 \\
+AG-FTGNN & Original & PCA-19 & cuda & \textbf{15} & 0.8406 & 0.9617 & 0.8366 & 72.25 \\
+GraphSAGE & Original & PCA-15 & cpu & 3 & 0.8392 & 0.9547 & 0.8262 & 50.93 \\
+GraphSAGE & Original & PCA-15 & cpu & \textbf{5} & 0.8451 & 0.9561 & 0.8288 & 58.86 \\
+GraphSAGE & Original & PCA-15 & cpu & 10 & 0.8552 & 0.9469 & 0.8181 & 63.09 \\
+GraphSAGE & Original & PCA-15 & cpu & 15 & 0.8472 & 0.9507 & 0.8281 & 111.43 \\
+AG-FTGNN & Original & PCA-15 & cuda & \textbf{3} & 0.8696 & 0.9680 & 0.8361 & 62.59 \\
+AG-FTGNN & Original & PCA-15 & cuda & 5 & 0.8649 & 0.9697 & 0.8341 & 65.85 \\
+AG-FTGNN & Original & PCA-15 & cuda & 10 & 0.8429 & 0.9555 & 0.8283 & 51.81 \\
+AG-FTGNN & Original & PCA-15 & cuda & 15 & 0.8435 & 0.9538 & 0.8323 & 66.66 \\
+GraphSAGE & SMOTE & Full-30 & cpu & 3 & 0.8667 & 0.9547 & 0.8376 & 88.36 \\
+GraphSAGE & SMOTE & Full-30 & cpu & \textbf{5} & 0.8671 & 0.9663 & 0.8492 & 115.86 \\
+GraphSAGE & SMOTE & Full-30 & cpu & 10 & 0.8552 & 0.9455 & 0.8299 & 169.57 \\
+GraphSAGE & SMOTE & Full-30 & cpu & 15 & 0.8649 & 0.9528 & 0.8329 & 217.53 \\
+AG-FTGNN & SMOTE & Full-30 & cuda & \textbf{3} & 0.8725 & 0.9619 & 0.8547 & 114.98 \\
+AG-FTGNN & SMOTE & Full-30 & cuda & 5 & 0.8725 & 0.9681 & 0.8443 & 118.37 \\
+AG-FTGNN & SMOTE & Full-30 & cuda & 10 & 0.8571 & 0.9633 & 0.8424 & 90.41 \\
+AG-FTGNN & SMOTE & Full-30 & cuda & 15 & 0.8652 & 0.9445 & 0.8495 & 144.85 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Original versus SMOTE training on the European Credit Card holdout. Seed 42. Bold marks the highest value within each model. Saved AG-FTGNN runs used CUDA. Baseline runs used CPU.}
+\label{tab:european-smote-comparison}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Model} & \textbf{Condition} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-score} & \textbf{MCC} & \textbf{ROC--AUC} & \textbf{AP} & \textbf{Accuracy} \\
+\midrule
+XGBoost & Original & \textbf{0.9595} & \textbf{0.7474} & \textbf{0.8402} & \textbf{0.8466} & \textbf{0.9623} & \textbf{0.8258} & \textbf{0.999524} \\
+XGBoost & SMOTE & 0.8533 & 0.6737 & 0.7529 & 0.7579 & 0.9509 & 0.6619 & 0.999260 \\
+FT-Transformer & Original & 0.8750 & 0.7368 & 0.8000 & 0.8027 & \textbf{0.9643} & \textbf{0.7676} & 0.999383 \\
+FT-Transformer & SMOTE & \textbf{0.8889} & \textbf{0.7579} & \textbf{0.8182} & \textbf{0.8205} & 0.9204 & 0.7529 & \textbf{0.999436} \\
+GraphSAGE & Original & \textbf{0.9706} & 0.6947 & \textbf{0.8098} & \textbf{0.8209} & \textbf{0.9653} & \textbf{0.7852} & \textbf{0.999454} \\
+GraphSAGE & SMOTE & 0.7955 & \textbf{0.7368} & 0.7650 & 0.7652 & 0.9312 & 0.7055 & 0.999242 \\
+\textbf{AG-FTGNN} & Original & \textbf{0.8780} & \textbf{0.7579} & \textbf{0.8136} & \textbf{0.8155} & \textbf{0.9705} & \textbf{0.8102} & \textbf{0.999418} \\
+\textbf{AG-FTGNN} & SMOTE & 0.8313 & 0.7263 & 0.7753 & 0.7767 & 0.9367 & 0.7524 & 0.999295 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
